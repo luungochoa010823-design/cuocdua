@@ -1,0 +1,6 @@
+{
+  "name": "Cuộc Đua Phần Cứng – Phần Mềm",
+  "description": "Trò chơi ôn tập Tin học lớp 4 – Bài 1: Phần cứng và phần mềm máy tính (Bộ sách Kết nối tri thức với cuộc sống).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
